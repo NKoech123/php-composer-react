@@ -1,0 +1,24 @@
+# Composer
+/vendor/
+composer.lock
+
+# React/Node
+/react/node_modules/
+/react/dist/
+/react/.vite/
+
+# Build output
+/public/assets/*.js
+/public/assets/*.css
+/public/assets/*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+

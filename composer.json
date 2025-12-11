@@ -1,0 +1,14 @@
+{
+    "name": "your-name/php-composer-react",
+    "description": "A simple PHP + Composer + React starter template",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
+
